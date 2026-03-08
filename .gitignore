@@ -1,0 +1,4 @@
+.gocache
+.idea.vscode/
+.DS_Store
+*.log
